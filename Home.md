@@ -1,1 +1,1 @@
-Welcome to the flight-battle-web-api wiki!
+文档都在docs里面
